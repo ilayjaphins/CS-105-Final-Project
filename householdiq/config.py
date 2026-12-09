@@ -73,13 +73,13 @@ FEATURE_GROUPS = [
         "Household Head Marital Status",
         "Household Head Highest Grade Completed",
         "Household Head Class of Worker",
-        "Household Head Occupation",
     ]),
     ("Housing", [
         "Type of Building/House",
         "Type of Roof",
         "Type of Walls",
         "Tenure Status",
+        "Number of bedrooms",
         "House Floor Area",
         "House Age",
         "Electricity",
@@ -87,6 +87,9 @@ FEATURE_GROUPS = [
         "Main Source of Water Supply",
     ]),
     ("Assets", [
+        "Number of Television",
+        "Number of CD/VCD/DVD",
+        "Number of Component/Stereo set",
         "Number of Refrigerator/Freezer",
         "Number of Washing Machine",
         "Number of Airconditioner",
@@ -98,16 +101,13 @@ FEATURE_GROUPS = [
         "Number of Motorized Banca",
         "Number of Motorcycle/Tricycle",
     ]),
-    ("Income source", [
-        "Main Source of Income",
-    ]),
 ]
 
 # Plain-English labels shown as widget tooltips.
 FEATURE_HELP = {
     "Region": "The administrative region where the household lives.",
     "Type of Household": "Whether the household is a single family, extended family, etc.",
-    "Agricultural Household indicator": "Whether any member works in agriculture.",
+    "Agricultural Household indicator": "Survey code for the household's agricultural status (0, 1 or 2) as defined in the FIES.",
     "Total Number of Family members": "All members of the household.",
     "Members with age less than 5 year old": "Children below age 5.",
     "Members with age 5 - 17 years old": "School-age children.",
@@ -117,7 +117,6 @@ FEATURE_HELP = {
     "Household Head Marital Status": "Civil status of the household head.",
     "Household Head Highest Grade Completed": "Highest educational level reached.",
     "Household Head Class of Worker": "Employment class (private, government, self-employed, etc.).",
-    "Household Head Occupation": "Primary occupation of the household head.",
     "Type of Building/House": "Single house, duplex, apartment, etc.",
     "Type of Roof": "Main roofing material.",
     "Type of Walls": "Main wall material.",
@@ -127,5 +126,8 @@ FEATURE_HELP = {
     "Electricity": "Whether the home has electricity.",
     "Toilet Facilities": "Type of toilet facility available.",
     "Main Source of Water Supply": "Where drinking/washing water comes from.",
-    "Main Source of Income": "Wages, entrepreneurial, remittances, etc.",
+    "Number of bedrooms": "Number of bedrooms in the dwelling.",
+    "Number of Television": "Television sets owned by the household.",
+    "Number of CD/VCD/DVD": "CD/VCD/DVD players owned.",
+    "Number of Component/Stereo set": "Component or stereo sets owned.",
 }
