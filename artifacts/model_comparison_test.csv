@@ -1,0 +1,5 @@
+Model,Test R²,Test MAE (PHP),Test RMSE (PHP)
+Linear Regression,-4785.0522,317920.94,18624004.23
+Decision Tree,0.5155,79810.82,187385.52
+Random Forest,0.7279,65660.48,140423.06
+Gradient Boosting,0.7354,65818.43,138475.31

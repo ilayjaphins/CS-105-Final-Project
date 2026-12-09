@@ -1,0 +1,5 @@
+Model,CV R²,CV MAE (PHP),CV RMSE (PHP)
+Linear Regression,-35165.3507,470576.24,30223072.04
+Decision Tree,0.5954,81646.73,183990.0
+Random Forest,0.7191,67023.74,154067.2
+Gradient Boosting,0.707,66862.5,157181.15

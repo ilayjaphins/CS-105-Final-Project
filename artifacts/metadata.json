@@ -1,0 +1,266 @@
+{
+  "numeric_features": {
+    "Region": {
+      "min": 0.0,
+      "max": 1.0,
+      "median": 0.0
+    },
+    "Main Source of Income": {
+      "min": 0.0,
+      "max": 1.0,
+      "median": 0.0
+    },
+    "Agricultural Household indicator": {
+      "min": 0.0,
+      "max": 2.0,
+      "median": 0.0
+    },
+    "Imputed House Rental Value": {
+      "min": 0.0,
+      "max": 1920000.0,
+      "median": 10800.0
+    },
+    "Crop Farming and Gardening expenses": {
+      "min": 0.0,
+      "max": 3729973.0,
+      "median": 0.0
+    },
+    "Total Income from Entrepreneurial Acitivites": {
+      "min": 0.0,
+      "max": 9234485.0,
+      "median": 19222.0
+    },
+    "Household Head Sex": {
+      "min": 0.0,
+      "max": 1.0,
+      "median": 0.0
+    },
+    "Household Head Age": {
+      "min": 9.0,
+      "max": 99.0,
+      "median": 51.0
+    },
+    "Household Head Marital Status": {
+      "min": 0.0,
+      "max": 1.0,
+      "median": 0.0
+    },
+    "Household Head Highest Grade Completed": {
+      "min": 0.0,
+      "max": 1.0,
+      "median": 0.0
+    },
+    "Household Head Job or Business Indicator": {
+      "min": 0.0,
+      "max": 1.0,
+      "median": 0.0
+    },
+    "Household Head Occupation": {
+      "min": 0.0,
+      "max": 1.0,
+      "median": 0.0
+    },
+    "Household Head Class of Worker": {
+      "min": 0.0,
+      "max": 1.0,
+      "median": 0.0
+    },
+    "Type of Household": {
+      "min": 0.0,
+      "max": 1.0,
+      "median": 0.0
+    },
+    "Total Number of Family members": {
+      "min": 1.0,
+      "max": 26.0,
+      "median": 4.0
+    },
+    "Members with age less than 5 year old": {
+      "min": 0.0,
+      "max": 5.0,
+      "median": 0.0
+    },
+    "Members with age 5 - 17 years old": {
+      "min": 0.0,
+      "max": 8.0,
+      "median": 1.0
+    },
+    "Total number of family members employed": {
+      "min": 0.0,
+      "max": 8.0,
+      "median": 1.0
+    },
+    "Type of Building/House": {
+      "min": 0.0,
+      "max": 1.0,
+      "median": 0.0
+    },
+    "Type of Roof": {
+      "min": 0.0,
+      "max": 1.0,
+      "median": 0.0
+    },
+    "Type of Walls": {
+      "min": 0.0,
+      "max": 1.0,
+      "median": 0.0
+    },
+    "House Floor Area": {
+      "min": 5.0,
+      "max": 998.0,
+      "median": 40.0
+    },
+    "House Age": {
+      "min": 0.0,
+      "max": 200.0,
+      "median": 17.0
+    },
+    "Number of bedrooms": {
+      "min": 0.0,
+      "max": 9.0,
+      "median": 2.0
+    },
+    "Tenure Status": {
+      "min": 0.0,
+      "max": 1.0,
+      "median": 0.0
+    },
+    "Toilet Facilities": {
+      "min": 0.0,
+      "max": 1.0,
+      "median": 0.0
+    },
+    "Electricity": {
+      "min": 0.0,
+      "max": 1.0,
+      "median": 1.0
+    },
+    "Main Source of Water Supply": {
+      "min": 0.0,
+      "max": 1.0,
+      "median": 0.0
+    },
+    "Number of Television": {
+      "min": 0.0,
+      "max": 6.0,
+      "median": 1.0
+    },
+    "Number of CD/VCD/DVD": {
+      "min": 0.0,
+      "max": 5.0,
+      "median": 0.0
+    },
+    "Number of Component/Stereo set": {
+      "min": 0.0,
+      "max": 5.0,
+      "median": 0.0
+    },
+    "Number of Refrigerator/Freezer": {
+      "min": 0.0,
+      "max": 5.0,
+      "median": 0.0
+    },
+    "Number of Washing Machine": {
+      "min": 0.0,
+      "max": 3.0,
+      "median": 0.0
+    },
+    "Number of Airconditioner": {
+      "min": 0.0,
+      "max": 5.0,
+      "median": 0.0
+    },
+    "Number of Car, Jeep, Van": {
+      "min": 0.0,
+      "max": 5.0,
+      "median": 0.0
+    },
+    "Number of Landline/wireless telephones": {
+      "min": 0.0,
+      "max": 4.0,
+      "median": 0.0
+    },
+    "Number of Cellular phone": {
+      "min": 0.0,
+      "max": 10.0,
+      "median": 2.0
+    },
+    "Number of Personal Computer": {
+      "min": 0.0,
+      "max": 6.0,
+      "median": 0.0
+    },
+    "Number of Stove with Oven/Gas Range": {
+      "min": 0.0,
+      "max": 3.0,
+      "median": 0.0
+    },
+    "Number of Motorized Banca": {
+      "min": 0.0,
+      "max": 3.0,
+      "median": 0.0
+    },
+    "Number of Motorcycle/Tricycle": {
+      "min": 0.0,
+      "max": 5.0,
+      "median": 0.0
+    }
+  },
+  "categorical_features": {},
+  "categorical_defaults": {},
+  "test_metrics": {
+    "R²": 0.727912774723598,
+    "MAE (PHP)": 65660.47630554311,
+    "RMSE (PHP)": 140423.0567625748
+  },
+  "n_households": 41544,
+  "best_model": "Random Forest",
+  "interval_80_multiplier": [
+    0.6656134287392678,
+    1.5376555378132561
+  ],
+  "feature_importance": {
+    "Region": 0.0,
+    "Main Source of Income": 0.0,
+    "Agricultural Household indicator": 0.00025852040086582484,
+    "Imputed House Rental Value": 0.13392780075567148,
+    "Crop Farming and Gardening expenses": 0.0,
+    "Total Income from Entrepreneurial Acitivites": 0.28453007854799645,
+    "Household Head Sex": 0.0,
+    "Household Head Age": 0.007588403599819405,
+    "Household Head Marital Status": 0.0,
+    "Household Head Highest Grade Completed": 0.0,
+    "Household Head Job or Business Indicator": 0.0,
+    "Household Head Occupation": 8.881784197001253e-17,
+    "Household Head Class of Worker": 4.4408920985006264e-17,
+    "Type of Household": 6.661338147750939e-17,
+    "Total Number of Family members": 0.00539969858354159,
+    "Members with age less than 5 year old": 5.882671224133329e-05,
+    "Members with age 5 - 17 years old": 0.00013808954683165454,
+    "Total number of family members employed": 0.048681271613068657,
+    "Type of Building/House": 0.0,
+    "Type of Roof": 0.0,
+    "Type of Walls": 4.4408920985006264e-17,
+    "House Floor Area": 0.0021648702885647573,
+    "House Age": 0.008510643673855744,
+    "Number of bedrooms": 0.001800000540480262,
+    "Tenure Status": 0.0,
+    "Toilet Facilities": 2.2204460492503132e-17,
+    "Electricity": 0.010187247855896753,
+    "Main Source of Water Supply": 0.0,
+    "Number of Television": 0.0038845045841110703,
+    "Number of CD/VCD/DVD": 0.0021161601765109284,
+    "Number of Component/Stereo set": 0.0006534656827362317,
+    "Number of Refrigerator/Freezer": 0.017197183210852018,
+    "Number of Washing Machine": 0.00609520893464679,
+    "Number of Airconditioner": 0.011652824609506719,
+    "Number of Car, Jeep, Van": 0.18736589271742463,
+    "Number of Landline/wireless telephones": 0.0009317925534505056,
+    "Number of Cellular phone": 0.024205884275200495,
+    "Number of Personal Computer": 0.10842761049156122,
+    "Number of Stove with Oven/Gas Range": 0.0011360768604147032,
+    "Number of Motorized Banca": 0.0,
+    "Number of Motorcycle/Tricycle": 0.003006729546917475
+  },
+  "sklearn_version": "1.9.1"
+}
