@@ -1,74 +1,9 @@
 {
   "numeric_features": {
-    "Region": {
-      "min": 0.0,
-      "max": 1.0,
-      "median": 0.0
-    },
-    "Main Source of Income": {
-      "min": 0.0,
-      "max": 1.0,
-      "median": 0.0
-    },
-    "Agricultural Household indicator": {
-      "min": 0.0,
-      "max": 2.0,
-      "median": 0.0
-    },
-    "Imputed House Rental Value": {
-      "min": 0.0,
-      "max": 1920000.0,
-      "median": 10800.0
-    },
-    "Crop Farming and Gardening expenses": {
-      "min": 0.0,
-      "max": 3729973.0,
-      "median": 0.0
-    },
-    "Total Income from Entrepreneurial Acitivites": {
-      "min": 0.0,
-      "max": 9234485.0,
-      "median": 19222.0
-    },
-    "Household Head Sex": {
-      "min": 0.0,
-      "max": 1.0,
-      "median": 0.0
-    },
     "Household Head Age": {
       "min": 9.0,
       "max": 99.0,
       "median": 51.0
-    },
-    "Household Head Marital Status": {
-      "min": 0.0,
-      "max": 1.0,
-      "median": 0.0
-    },
-    "Household Head Highest Grade Completed": {
-      "min": 0.0,
-      "max": 1.0,
-      "median": 0.0
-    },
-    "Household Head Job or Business Indicator": {
-      "min": 0.0,
-      "max": 1.0,
-      "median": 0.0
-    },
-    "Household Head Occupation": {
-      "min": 0.0,
-      "max": 1.0,
-      "median": 0.0
-    },
-    "Household Head Class of Worker": {
-      "min": 0.0,
-      "max": 1.0,
-      "median": 0.0
-    },
-    "Type of Household": {
-      "min": 0.0,
-      "max": 1.0,
-      "median": 0.0
     },
     "Total Number of Family members": {
       "min": 1.0,
@@ -90,21 +25,6 @@
       "max": 8.0,
       "median": 1.0
     },
-    "Type of Building/House": {
-      "min": 0.0,
-      "max": 1.0,
-      "median": 0.0
-    },
-    "Type of Roof": {
-      "min": 0.0,
-      "max": 1.0,
-      "median": 0.0
-    },
-    "Type of Walls": {
-      "min": 0.0,
-      "max": 1.0,
-      "median": 0.0
-    },
     "House Floor Area": {
       "min": 5.0,
       "max": 998.0,
@@ -120,25 +40,10 @@
       "max": 9.0,
       "median": 2.0
     },
-    "Tenure Status": {
-      "min": 0.0,
-      "max": 1.0,
-      "median": 0.0
-    },
-    "Toilet Facilities": {
-      "min": 0.0,
-      "max": 1.0,
-      "median": 0.0
-    },
     "Electricity": {
       "min": 0.0,
       "max": 1.0,
       "median": 1.0
-    },
-    "Main Source of Water Supply": {
-      "min": 0.0,
-      "max": 1.0,
-      "median": 0.0
     },
     "Number of Television": {
       "min": 0.0,
@@ -206,61 +111,230 @@
       "median": 0.0
     }
   },
-  "categorical_features": {},
-  "categorical_defaults": {},
+  "categorical_features": {
+    "Region": [
+      " ARMM",
+      "CAR",
+      "Caraga",
+      "I - Ilocos Region",
+      "II - Cagayan Valley",
+      "III - Central Luzon",
+      "IVA - CALABARZON",
+      "IVB - MIMAROPA",
+      "IX - Zasmboanga Peninsula",
+      "NCR",
+      "V - Bicol Region",
+      "VI - Western Visayas",
+      "VII - Central Visayas",
+      "VIII - Eastern Visayas",
+      "X - Northern Mindanao",
+      "XI - Davao Region",
+      "XII - SOCCSKSARGEN"
+    ],
+    "Agricultural Household indicator": [
+      "Code 0",
+      "Code 1",
+      "Code 2"
+    ],
+    "Household Head Sex": [
+      "Female",
+      "Male"
+    ],
+    "Household Head Marital Status": [
+      "Annulled",
+      "Divorced/Separated",
+      "Married",
+      "Single",
+      "Unknown",
+      "Widowed"
+    ],
+    "Household Head Highest Grade Completed": [
+      "Agriculture, Forestry, and Fishery Programs",
+      "Architecture and Building Programs",
+      "Arts Programs",
+      "Basic Programs",
+      "Business and Administration Programs",
+      "Computing/Information Technology Programs",
+      "Elementary Graduate",
+      "Engineering and Engineering Trades Programs",
+      "Engineering and Engineering trades Programs",
+      "Environmental Protection Programs",
+      "First Year College",
+      "First Year High School",
+      "First Year Post Secondary",
+      "Fourth Year College",
+      "Grade 1",
+      "Grade 2",
+      "Grade 3",
+      "Grade 4",
+      "Grade 5",
+      "Grade 6",
+      "Health Programs",
+      "High School Graduate",
+      "Humanities Programs",
+      "Journalism and Information Programs",
+      "Law Programs",
+      "Life Sciences Programs",
+      "Manufacturing and Processing Programs",
+      "Mathematics and Statistics Programs",
+      "No Grade Completed",
+      "Other Programs in Education at the Third Level, First Stage, of the Type that Leads to an Award not Equivalent to a First University or Baccalaureate Degree",
+      "Other Programs of Education at the Third Level, First Stage, of the Type that Leads to a Baccalaureate or First University/Professional Degree (HIgher Education Level, First Stage, or Collegiate Education Level)",
+      "Personal Services Programs",
+      "Physical Sciences Programs",
+      "Post Baccalaureate",
+      "Preschool",
+      "Second Year College",
+      "Second Year High School",
+      "Second Year Post Secondary",
+      "Security Services Programs",
+      "Social Services Programs",
+      "Social and Behavioral Science Programs",
+      "Teacher Training and Education Sciences Programs",
+      "Third Year College",
+      "Third Year High School",
+      "Transport Services Programs",
+      "Veterinary Programs"
+    ],
+    "Household Head Class of Worker": [
+      "Employer in own family-operated farm or business",
+      "Not reported / not applicable",
+      "Self-employed wihout any employee",
+      "Worked for government/government corporation",
+      "Worked for private establishment",
+      "Worked for private household",
+      "Worked with pay in own family-operated farm or business",
+      "Worked without pay in own family-operated farm or business"
+    ],
+    "Type of Household": [
+      "Extended Family",
+      "Single Family",
+      "Two or More Nonrelated Persons/Members"
+    ],
+    "Type of Building/House": [
+      "Commercial/industrial/agricultural building",
+      "Duplex",
+      "Institutional living quarter",
+      "Multi-unit residential",
+      "Other building unit (e.g. cave, boat)",
+      "Single house"
+    ],
+    "Type of Roof": [
+      "Light material (cogon,nipa,anahaw)",
+      "Mixed but predominantly light materials",
+      "Mixed but predominantly salvaged materials",
+      "Mixed but predominantly strong materials",
+      "Not Applicable",
+      "Salvaged/makeshift materials",
+      "Strong material(galvanized,iron,al,tile,concrete,brick,stone,asbestos)"
+    ],
+    "Type of Walls": [
+      "Light",
+      "NOt applicable",
+      "Quite Strong",
+      "Salvaged",
+      "Strong",
+      "Very Light"
+    ],
+    "Tenure Status": [
+      "Not Applicable",
+      "Own house, rent lot",
+      "Own house, rent-free lot with consent of owner",
+      "Own house, rent-free lot without consent of owner",
+      "Own or owner-like possession of house and lot",
+      "Rent house/room including lot",
+      "Rent-free house and lot with consent of owner",
+      "Rent-free house and lot without consent of owner"
+    ],
+    "Toilet Facilities": [
+      "Closed pit",
+      "Not reported / not applicable",
+      "Open pit",
+      "Others",
+      "Water-sealed, other depository, shared with other household",
+      "Water-sealed, other depository, used exclusively by household",
+      "Water-sealed, sewer septic tank, shared with other household",
+      "Water-sealed, sewer septic tank, used exclusively by household"
+    ],
+    "Main Source of Water Supply": [
+      "Dug well",
+      "Lake, river, rain and others",
+      "Others",
+      "Own use, faucet, community water system",
+      "Own use, tubed/piped deep well",
+      "Peddler",
+      "Protected spring, river, stream, etc",
+      "Shared, faucet, community water system",
+      "Shared, tubed/piped deep well",
+      "Tubed/piped shallow well",
+      "Unprotected spring, river, stream, etc"
+    ]
+  },
+  "categorical_defaults": {
+    "Region": "IVA - CALABARZON",
+    "Agricultural Household indicator": "Code 0",
+    "Household Head Sex": "Male",
+    "Household Head Marital Status": "Married",
+    "Household Head Highest Grade Completed": "High School Graduate",
+    "Household Head Class of Worker": "Self-employed wihout any employee",
+    "Type of Household": "Single Family",
+    "Type of Building/House": "Single house",
+    "Type of Roof": "Strong material(galvanized,iron,al,tile,concrete,brick,stone,asbestos)",
+    "Type of Walls": "Strong",
+    "Tenure Status": "Own or owner-like possession of house and lot",
+    "Toilet Facilities": "Water-sealed, sewer septic tank, used exclusively by household",
+    "Main Source of Water Supply": "Own use, faucet, community water system"
+  },
   "test_metrics": {
-    "R²": 0.727912774723598,
-    "MAE (PHP)": 65660.47630554311,
-    "RMSE (PHP)": 140423.0567625748
+    "R²": 0.6073400583793109,
+    "R² (log)": 0.7539168782852077,
+    "MAE (PHP)": 73986.44378523469,
+    "RMSE (PHP)": 168691.28465738564,
+    "Median AE (PHP)": 37316.073380279995,
+    "MAPE (%)": 30.77891551031434
   },
   "n_households": 41544,
-  "best_model": "Random Forest",
+  "best_model": "Gradient Boosting",
   "interval_80_multiplier": [
-    0.6656134287392678,
-    1.5376555378132561
+    0.6292171823903451,
+    1.5779525486047745
   ],
   "feature_importance": {
-    "Region": 0.0,
-    "Main Source of Income": 0.0,
-    "Agricultural Household indicator": 0.00025852040086582484,
-    "Imputed House Rental Value": 0.13392780075567148,
-    "Crop Farming and Gardening expenses": 0.0,
-    "Total Income from Entrepreneurial Acitivites": 0.28453007854799645,
-    "Household Head Sex": 0.0,
-    "Household Head Age": 0.007588403599819405,
+    "Region": 0.03206215768657379,
+    "Agricultural Household indicator": 0.01251801697485384,
+    "Household Head Sex": 0.00013811696172396636,
+    "Household Head Age": 0.002036280924839917,
     "Household Head Marital Status": 0.0,
-    "Household Head Highest Grade Completed": 0.0,
-    "Household Head Job or Business Indicator": 0.0,
-    "Household Head Occupation": 8.881784197001253e-17,
-    "Household Head Class of Worker": 4.4408920985006264e-17,
-    "Type of Household": 6.661338147750939e-17,
-    "Total Number of Family members": 0.00539969858354159,
-    "Members with age less than 5 year old": 5.882671224133329e-05,
-    "Members with age 5 - 17 years old": 0.00013808954683165454,
-    "Total number of family members employed": 0.048681271613068657,
-    "Type of Building/House": 0.0,
-    "Type of Roof": 0.0,
-    "Type of Walls": 4.4408920985006264e-17,
-    "House Floor Area": 0.0021648702885647573,
-    "House Age": 0.008510643673855744,
-    "Number of bedrooms": 0.001800000540480262,
-    "Tenure Status": 0.0,
-    "Toilet Facilities": 2.2204460492503132e-17,
-    "Electricity": 0.010187247855896753,
-    "Main Source of Water Supply": 0.0,
-    "Number of Television": 0.0038845045841110703,
-    "Number of CD/VCD/DVD": 0.0021161601765109284,
-    "Number of Component/Stereo set": 0.0006534656827362317,
-    "Number of Refrigerator/Freezer": 0.017197183210852018,
-    "Number of Washing Machine": 0.00609520893464679,
-    "Number of Airconditioner": 0.011652824609506719,
-    "Number of Car, Jeep, Van": 0.18736589271742463,
-    "Number of Landline/wireless telephones": 0.0009317925534505056,
-    "Number of Cellular phone": 0.024205884275200495,
-    "Number of Personal Computer": 0.10842761049156122,
-    "Number of Stove with Oven/Gas Range": 0.0011360768604147032,
-    "Number of Motorized Banca": 0.0,
-    "Number of Motorcycle/Tricycle": 0.003006729546917475
+    "Household Head Highest Grade Completed": 0.016682318833601162,
+    "Household Head Class of Worker": 0.008597753537423692,
+    "Type of Household": 0.0008576355891628306,
+    "Total Number of Family members": 0.07201769060932213,
+    "Members with age less than 5 year old": 0.0018784712173377737,
+    "Members with age 5 - 17 years old": 0.0012835382375397052,
+    "Total number of family members employed": 0.03298842785831095,
+    "Type of Building/House": 5.10864354123175e-05,
+    "Type of Roof": 0.00046762264992485927,
+    "Type of Walls": 0.003119241726761235,
+    "House Floor Area": 0.006557321746858369,
+    "House Age": 0.0029702677722410085,
+    "Number of bedrooms": 0.006150378344801766,
+    "Tenure Status": 0.00041587934254203594,
+    "Toilet Facilities": 0.004083830456779269,
+    "Electricity": 6.737920013260013e-05,
+    "Main Source of Water Supply": 0.006260964365371824,
+    "Number of Television": 0.006478228009491205,
+    "Number of CD/VCD/DVD": 0.00099588392011567,
+    "Number of Component/Stereo set": 0.0007252633835429289,
+    "Number of Refrigerator/Freezer": 0.02420408986621867,
+    "Number of Washing Machine": 0.010675244663599903,
+    "Number of Airconditioner": 0.008650218038372381,
+    "Number of Car, Jeep, Van": 0.014807196326005556,
+    "Number of Landline/wireless telephones": 0.0010613570707591169,
+    "Number of Cellular phone": 0.05029885162604271,
+    "Number of Personal Computer": 0.02436767372383437,
+    "Number of Stove with Oven/Gas Range": 0.002601581834631905,
+    "Number of Motorized Banca": 0.00021678047112592136,
+    "Number of Motorcycle/Tricycle": 0.009082136726689071
   },
-  "sklearn_version": "1.9.1"
+  "sklearn_version": "1.6.1"
 }

@@ -1,0 +1,4 @@
+Model,Best CV R² (log),Best parameters
+Decision Tree,0.6634542514015558,"{""min_samples_split"": 10, ""min_samples_leaf"": 50, ""max_depth"": 8}"
+Random Forest,0.7332392789418729,"{""n_estimators"": 250, ""min_samples_leaf"": 2, ""max_features"": ""sqrt"", ""max_depth"": 20}"
+Gradient Boosting,0.7516162895112227,"{""subsample"": 1.0, ""n_estimators"": 300, ""min_samples_leaf"": 20, ""max_depth"": 5, ""learning_rate"": 0.1}"
