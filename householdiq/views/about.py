@@ -38,8 +38,9 @@ def render(assets) -> None:
     st.write("")
     st.markdown("### Selected Model")
     st.success(
-        f"{assets.model_name} was selected based on 5-fold cross-validation "
-        "performance and confirmed on a held-out test set."
+        f"{assets.model_name} was selected for the highest 5-fold cross-validated "
+        "R² on the log-income scale (training data only) and then evaluated once "
+        "on a held-out test set."
     )
 
     st.write("")

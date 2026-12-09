@@ -35,6 +35,8 @@ def render(assets) -> None:
     st.write("")
     st.markdown("### Model Comparison")
     test_df = load_csv(config.CSV_MODEL_COMPARISON)
+    if not test_df.empty:
+        test_df = test_df.reset_index()   # load_csv uses column 0 as the index; keep "Model" visible
     if test_df.empty:
         st.info("Model comparison data is not available.")
     else:
@@ -47,6 +49,8 @@ def render(assets) -> None:
     st.write("")
     st.markdown("### Cross-Validation Results")
     cv_df = load_csv(config.CSV_CV_COMPARISON)
+    if not cv_df.empty:
+        cv_df = cv_df.reset_index()
     if cv_df.empty:
         st.info("Cross-validation results are not available.")
     else:
