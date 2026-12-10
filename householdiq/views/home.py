@@ -55,6 +55,9 @@ def render(assets) -> None:
         )
 
     st.write("")
-    if st.button("Start Income Prediction", use_container_width=False):
+    
+    # FIX: Use a callback to change the page safely
+    def go_to_prediction():
         st.session_state["page"] = config.PAGE_PREDICT
-        st.rerun()
+
+    st.button("Start Income Prediction", use_container_width=False, on_click=go_to_prediction)
