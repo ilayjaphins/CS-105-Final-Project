@@ -44,12 +44,19 @@ CSS = """
 .info-card h4 { color: var(--text-color); margin: 0 0 8px 0; }
 .info-card p { opacity: 0.8; margin: 0; }
 
+/* FIXED: Force a solid blue background and white text so it works in Light and Dark mode */
 .stButton > button, .stFormSubmitButton > button, .stDownloadButton > button {
-    background-color: var(--primary-color); color: white; border: none; border-radius: 9px;
-    padding: 10px 22px; font-weight: 600;
+    background-color: #2563EB !important; 
+    color: #FFFFFF !important; 
+    border: none;
+    border-radius: 9px;
+    padding: 10px 22px;
+    font-weight: 600;
 }
-.stButton > button:hover, .stFormSubmitButton > button:hover,
-.stDownloadButton > button:hover { filter: brightness(1.1); }
+.stButton > button:hover, .stFormSubmitButton > button:hover, .stDownloadButton > button:hover {
+    background-color: #1D4ED8 !important; 
+    color: #FFFFFF !important;
+}
 
 /* Navigation pills */
 .st-key-page div[role="radiogroup"] { gap: 10px; }
@@ -60,7 +67,7 @@ CSS = """
     padding: 8px 18px;
 }
 .st-key-page div[role="radiogroup"] label:has(input:checked) {
-    border-color: var(--primary-color);
+    border-color: #2563EB;
 }
 
 .app-footer { text-align: center; opacity: 0.5; font-size: 12px; padding-top: 35px; }
